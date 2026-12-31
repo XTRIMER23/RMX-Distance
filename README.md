@@ -2,14 +2,15 @@
 
 # RMX Distance
 
-**Автономный центр удалённого управления ПК (Windows / Linux) и быстрого приёма помощи по одноразовому коду**
+**Единый автономный центр удалённого управления ПК (Windows / Linux) и быстрого приёма помощи по коду**
 
-![Release](https://img.shields.io/badge/release-v1.8.2-38bdf8?style=for-the-badge)
+![Release](https://img.shields.io/badge/release-v1.9.0-38bdf8?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078d4?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-x64%20GTK3%20VA--API-f59e0b?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-00f5a0?style=for-the-badge)
 ![License](https://img.shields.io/badge/Edition-Free%20%7C%20Pro%20%7C%20Team-8b5cf6?style=for-the-badge)
 
-[⬇ Скачать v1.8.2 (Releases)](https://github.com/XTRIMER23/RMX-Distance/releases/latest) · [💳 Купить Pro / Триал 7 дн. (Telegram)](https://t.me/RMXdistace_bot) · [🌐 Сайт проекта](https://xtrimer23.github.io/RMX-Distance/) · [🐛 Сообщить об ошибке](https://github.com/XTRIMER23/RMX-Distance/issues/new/choose)
+[⬇ Скачать v1.9.0 (Releases)](https://github.com/XTRIMER23/RMX-Distance/releases/latest) · [💳 Купить Pro / Триал 7 дн. (Telegram)](https://t.me/RMXdistace_bot) · [🌐 Сайт проекта](https://xtrimer23.github.io/RMX-Distance/) · [🐛 Сообщить об ошибке](https://github.com/XTRIMER23/RMX-Distance/issues/new/choose)
 
 </div>
 
@@ -18,39 +19,39 @@
 **RMX Distance** работает **без установки и без центральных серверов разработчика** — напрямую по **Wi-Fi / LAN / Direct IP / VPN / Tailscale**.  
 Все соединения защищены шифрованием (**Ed25519 / X25519 + AES-256-GCM**), а каждый компонент при первом запуске требует явного принятия **Пользовательского соглашения (EULA)** и информированного согласия владельца ПК.
 
-> 📥 **Актуальная версия:** [**`v1.8.2`**](https://github.com/XTRIMER23/RMX-Distance/releases/latest) *(исправлен перезапуск при автообновлении Windows, надёжное скачивание публичных релизов без токена, релизная подпись Android APK, интеграция бота `@RMXdistace_bot`).*
+> 📥 **Актуальная версия:** [**`v1.9.0`**](https://github.com/XTRIMER23/RMX-Distance/releases/latest) *(единое приложение с режимом приёма помощи `--client`, встроенный транспорт `RMX Link` + `HyperStream` E2EE UDP, аппаратный H.264 60+ FPS `WebCodecs` / Linux `VA-API` плеер в **Pro**, изолированные сохраняемые рабочие столы Linux/Windows в **Team**).*
 
 ---
 
-## ⬇ Скачать RMX Distance v1.8.2
+## ⬇ Скачать RMX Distance v1.9.0
 
 | Файл | Назначение | Платформа |
 |---|---|---|
-| **[`RMX-Distance.exe`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance.exe)** | **Центр управления (Администратор)** — управление своими ПК, телефоном, вход по коду, флешка `SSH-KIT`, обновления | Windows 10 / 11 (x64) |
-| **[`RMX-Distance-Client.exe`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-Client.exe)** | **Клиент приёма помощи** — кидаете на нужный ПК: сам ставит всё нужное с прогрессом и даёт 6-значный код | Windows 10 / 11 (x64) |
-| **[`RMX-Distance-v1.8.2.apk`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-v1.8.2.apk)** | **Мобильный центр управления** — управление домашним ПК и клиентами прямо со смартфона (релизная подпись) | Android 8.0+ (`arm64` / `arm32`) |
-| **[`RMX-Distance-Portable-v1.8.2-win64.zip`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-Portable-v1.8.2-win64.zip)** | **Офлайн-комплект для флешки** — оба `.exe` + локальные установщики `OpenSSH` и `Tailscale` внутри `assets/` | Windows 10 / 11 (x64) |
+| **[`RMX-Distance.exe`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance.exe)** | **Единое приложение** — управление ПК, вход по коду, приём помощи (`--client`), `HyperStream` 60+ FPS, флешка `SSH-KIT` | Windows 10 / 11 (x64) |
+| **[`RMX-Distance-linux-amd64`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-linux-amd64)** | **Единое приложение для Linux** — Wayland/X11 хост и нативный `VA-API / OpenGL` плеер (F8 захват мыши) | Linux x64 |
+| **[`RMX-Distance-Portable-v1.9.0-win64.zip`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-Portable-v1.9.0-win64.zip)** | **Офлайн-комплект для флешки** — `RMX-Distance.exe` + локальные установщики `OpenSSH` и `Tailscale` внутри `assets/` | Windows 10 / 11 (x64) |
+| **[`RMX-Distance-v1.8.2.apk`](https://github.com/XTRIMER23/RMX-Distance/releases/download/v1.8.2/RMX-Distance-v1.8.2.apk)** | **Мобильный центр управления** — управление домашним ПК и клиентами со смартфона *(релиз v1.8.2 APK)* | Android 8.0+ (`arm64` / `arm32`) |
 
-### Контрольные суммы SHA-256 и VirusTotal (`v1.8.2`)
+### Контрольные суммы SHA-256 и VirusTotal (`v1.9.0`)
 
 | Файл | SHA-256 | Проверка |
 |---|---|---|
-| `RMX-Distance.exe` | `1e7e5aa95c12f68af4d03093dc325adc30be7e61983096cbc3c85d111de8e93e` | [VirusTotal](https://www.virustotal.com/gui/file/1e7e5aa95c12f68af4d03093dc325adc30be7e61983096cbc3c85d111de8e93e) |
-| `RMX-Distance-Client.exe` | `1fef9e1ca31abdec6f2aded641752fecdac04a6397844d85722b3ab75faccf40` | [VirusTotal](https://www.virustotal.com/gui/file/1fef9e1ca31abdec6f2aded641752fecdac04a6397844d85722b3ab75faccf40) |
+| `RMX-Distance.exe` | `da854a422d1f1f345fc268cf6e5b8ab7cec5166ccf8f2eb9e424f1271800c57d` | [VirusTotal](https://www.virustotal.com/gui/file/da854a422d1f1f345fc268cf6e5b8ab7cec5166ccf8f2eb9e424f1271800c57d) |
+| `RMX-Distance-linux-amd64` | `77766b1ed9b5b4a20fae65ce76027e61a15ef790a56727afaa48ed19c4fb3b6b` | [VirusTotal](https://www.virustotal.com/gui/file/77766b1ed9b5b4a20fae65ce76027e61a15ef790a56727afaa48ed19c4fb3b6b) |
+| `RMX-Distance-Portable-v1.9.0-win64.zip` | `41f521eefbc1f8e00478ee69b76b94a26194e680e66c51debd7d90b80ce934c7` | [VirusTotal](https://www.virustotal.com/gui/file/41f521eefbc1f8e00478ee69b76b94a26194e680e66c51debd7d90b80ce934c7) |
 | `RMX-Distance-v1.8.2.apk` | `dff2994e7e6e7a4b9b3d3514086231b21cdf01348509fce3a05f30558f399a21` | [VirusTotal](https://www.virustotal.com/gui/file/dff2994e7e6e7a4b9b3d3514086231b21cdf01348509fce3a05f30558f399a21) |
-| `RMX-Distance-Portable-v1.8.2-win64.zip` | `51ac9c3ae55517e5e008612fc96bc54c6b3ea784cc64a8022417052c577a0621` | [VirusTotal](https://www.virustotal.com/gui/file/51ac9c3ae55517e5e008612fc96bc54c6b3ea784cc64a8022417052c577a0621) |
 
 ---
 
-## 🔑 Два режима подключения
+## 🔑 Два режима работы в одном приложении
 
-### Режим 1. Подключение по коду (как AnyDesk — `RMX-Distance-Client.exe`)
-Идеально, чтобы подключиться к знакомому или клиенту без ручной возни с настройками:
-1. Владелец целевого ПК запускает портативный **`RMX-Distance-Client.exe`**, читает **EULA** (кнопка подтверждения активируется после прокрутки и отметки всех пунктов) и выбирает режим:
-   - **🟢 Разовый сеанс (по умолчанию):** порт `47825` и при необходимости Tailscale поднимаются **только на время сеанса**. OpenSSH не ставится, «чёрный экран» и блокировка ввода жёстко отключены. При закрытии окна клиент сам делает `tailscale logout`, закрывает временное правило Брандмауэра и не оставляет ключей.
-   - **🔵 Постоянный доступ:** Tailscale остаётся в фоне на постоянку, а после подтверждения входящего запроса клиент с прогресс-баром сам ставит **OpenSSH Server**, добавляет ключ администратора (`Ed25519`) и открывает порт `22`.
-2. Клиент сам проверяет `Edge WebView2`, открывает порт в Брандмауэре Windows и при необходимости скачивает и настраивает **Tailscale** (через браузер или по одноразовому сетевому токену `RMXNET:...`, выписанному админом в своей программе — **никаких данных разработчика внутри `.exe` нет**).
-3. Администратор в **`RMX-Distance.exe`** (или на Android) нажимает **🔑 Войти по коду**, вводит 6 цифр, а на экране клиента появляется запрос с кнопками **«Принять на 1 сеанс»**, **«Принять + Постоянный»** и **«Отклонить»**. Во время настройки прогресс в процентах отображается и клиенту, и администратору.
+### Режим 1. Приём и подключение по коду (как AnyDesk — внутри `RMX-Distance`)
+Идеально, чтобы подключиться к знакомому или клиенту без отдельного файла и ручных настроек:
+1. Владелец целевого ПК запускает **`RMX-Distance.exe`** (вкладка **«Принять помощь»** или флаг **`--client`**), читает **EULA** и выбирает режим:
+   - **🟢 Разовый сеанс (по умолчанию):** порт `47825` и при необходимости Tailscale поднимаются **только на время сеанса**. OpenSSH не ставится, «чёрный экран» и блокировка ввода жёстко отключены. При закрытии окна временный доступ полностью отключается.
+   - **🔵 Постоянный доступ:** включает защищённый **`RMX Link`** (`Ed25519 + X25519 + AES-256-GCM`) и OpenSSH без ручного копирования ключей.
+2. Приложение само проверяет компоненты, открывает порт в Брандмауэре Windows и выдаёт 6-значный код.
+3. Оператор в **`RMX-Distance`** нажимает **🔑 Войти по коду**, вводит 6 цифр, а владелец ПК нажимает **«Принять на 1 сеанс»**, **«Принять + Постоянный»** или **«Отклонить»**.
 
 ### Режим 2. Постоянное управление своими ПК и связка ПК ↔ Android
 1. Запустите **`RMX-Distance.exe`** на домашнем ПК и перейдите в **⇄ Синхронизация → Показать код привязки** (там же при первом запуске можно в 1 клик подготовить приём SSH-подключений кнопкой **🛠 Настроить приём с телефона**).
@@ -64,14 +65,15 @@
 | Возможность | Free (0 ₽) | Pro (390 ₽ / мес) | Team (1 190 ₽ / мес) |
 |---|---|---|---|
 | Управляемые постоянные ПК | **1 ПК** *(включая свой ПК с телефона)* | **5 ПК** | **Без ограничений** |
-| Приём и подключение по коду (`RMX-Distance-Client.exe`) | **✓** (разовый/постоянный, до 30 FPS) | **✓** (Turbo 60 FPS) | **✓** (Turbo 60 FPS) |
-| Удалённый рабочий стол | Стандарт **30 FPS** | **Turbo DXGI 60 FPS** + WASAPI звук + приватность | **Turbo DXGI 60 FPS** + WASAPI звук + приватность |
+| Приём и подключение по коду (`--client` / «Принять помощь») | **✓** (до 30 FPS) | **✓** (HyperStream 60+ FPS) | **✓** (HyperStream 60+ FPS) |
+| Удалённый рабочий стол | Стандарт **30 FPS** | **HyperStream 60+ FPS** (`H.264 GPU`, `UDP E2EE`, `WebCodecs` / `VA-API`) + звук + приватность | **HyperStream 60+ FPS** + звук + приватность |
 | Конструктор загрузочных флешек `SSH-KIT` | **✓** | **✓** | **✓** |
 | Привязка **ПК ↔ Android** | **✓** | **✓** | **✓** |
 | Мульти-терминал (`xterm.js` + PTY), менеджер файлов `SFTP` | — | **✓** | **✓** |
 | Монитор CPU/RAM/GPU/процессов, SSH-туннели, Wake-on-LAN | — | **✓** | **✓** |
 | Быстрые макросы, скриншоты, разовый инвайт другу `.cmd` | — | **✓** | **✓** |
 | Зашифрованные резервные копии `.rmxbackup` | — | **✓** | **✓** |
+| **Много рабочих столов** *(изолированные сохраняемые столы + одновременная работа на 1 ПК)* | — | — | **✓** |
 | **Массовые команды и рассылка файлов (`Broadcast`)** | — | — | **✓** |
 | Автообновления через GitHub Releases | **✓** | **✓** | **✓** |
 
