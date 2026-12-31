@@ -30,7 +30,7 @@
 | **[`RMX-Distance.exe`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance.exe)** | **Единое приложение** — управление ПК, вход по коду, приём помощи (`--client`), `HyperStream` 60+ FPS, флешка `SSH-KIT` | Windows 10 / 11 (x64) |
 | **[`RMX-Distance-linux-amd64`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-linux-amd64)** | **Единое приложение для Linux** — Wayland/X11 хост и нативный `VA-API / OpenGL` плеер (F8 захват мыши) | Linux x64 |
 | **[`RMX-Distance-Portable-v1.9.0-win64.zip`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-Portable-v1.9.0-win64.zip)** | **Офлайн-комплект для флешки** — `RMX-Distance.exe` + локальные установщики `OpenSSH` и `Tailscale` внутри `assets/` | Windows 10 / 11 (x64) |
-| **[`RMX-Distance-v1.8.2.apk`](https://github.com/XTRIMER23/RMX-Distance/releases/download/v1.8.2/RMX-Distance-v1.8.2.apk)** | **Мобильный центр управления** — управление домашним ПК и клиентами со смартфона *(релиз v1.8.2 APK)* | Android 8.0+ (`arm64` / `arm32`) |
+| **[`RMX-Distance-v1.9.0.apk`](https://github.com/XTRIMER23/RMX-Distance/releases/latest/download/RMX-Distance-v1.9.0.apk)** | **Мобильный центр управления** — управление домашним ПК и клиентами со смартфона *(релиз v1.9.0 APK, debug-подпись)* | Android 8.0+ (`arm64` / `arm32`) |
 
 ### Контрольные суммы SHA-256 и VirusTotal (`v1.9.0`)
 
@@ -39,7 +39,7 @@
 | `RMX-Distance.exe` | `da854a422d1f1f345fc268cf6e5b8ab7cec5166ccf8f2eb9e424f1271800c57d` | [VirusTotal](https://www.virustotal.com/gui/file/da854a422d1f1f345fc268cf6e5b8ab7cec5166ccf8f2eb9e424f1271800c57d) |
 | `RMX-Distance-linux-amd64` | `77766b1ed9b5b4a20fae65ce76027e61a15ef790a56727afaa48ed19c4fb3b6b` | [VirusTotal](https://www.virustotal.com/gui/file/77766b1ed9b5b4a20fae65ce76027e61a15ef790a56727afaa48ed19c4fb3b6b) |
 | `RMX-Distance-Portable-v1.9.0-win64.zip` | `41f521eefbc1f8e00478ee69b76b94a26194e680e66c51debd7d90b80ce934c7` | [VirusTotal](https://www.virustotal.com/gui/file/41f521eefbc1f8e00478ee69b76b94a26194e680e66c51debd7d90b80ce934c7) |
-| `RMX-Distance-v1.8.2.apk` | `dff2994e7e6e7a4b9b3d3514086231b21cdf01348509fce3a05f30558f399a21` | [VirusTotal](https://www.virustotal.com/gui/file/dff2994e7e6e7a4b9b3d3514086231b21cdf01348509fce3a05f30558f399a21) |
+| `RMX-Distance-v1.9.0.apk` | `b4e9cd6a4a85490a1d2176243f9d51a85c31ae2e3aba93d394950825a7d3dfc1` | [VirusTotal](https://www.virustotal.com/gui/file/b4e9cd6a4a85490a1d2176243f9d51a85c31ae2e3aba93d394950825a7d3dfc1) |
 
 ---
 
